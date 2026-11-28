@@ -1,0 +1,7 @@
+services:
+    ddfastapi:
+        build:
+            context: ./
+            dockerfile: ./Dockerfile
+        volumes:
+            - .:/src

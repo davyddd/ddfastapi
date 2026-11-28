@@ -1,0 +1,10 @@
+# Changes here will be overwritten by Copier; do NOT edit manually.
+_commit: v0.0.13
+_src_path: gh:davyddd/dd-lib-stub
+copyright_year: 2026
+max_python_version: '3.15'
+min_python_version: '3.11'
+package_description: 'FastAPI helpers: dddesign error handlers and ASGI middlewares for log properties, request logging and Sentry tags'
+package_keywords: python, ddfastapi, fastapi, starlette, asgi, middleware, logging, request logging, exception handlers, sentry, dddesign
+package_name: ddfastapi
+test_matrix: '{"fastapi": ["fastapi<0.139", "fastapi<0.166"], "sentry-sdk": ["sentry-sdk<3", "sentry-sdk<4"]}'
